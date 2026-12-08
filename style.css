@@ -7,4 +7,4 @@ h1 { font-size: 34px; margin: 0 0 4px; } h2 { font-size: 20px; margin: 32px 0 8p
 section { background: var(--card); border-radius: 14px; padding: 4px 20px 12px; margin: 16px 0; }
 a { color: var(--accent); } nav { margin-bottom: 32px; } nav a { margin-right: 16px; }
 footer { color: var(--muted); font-size: 14px; margin-top: 40px; }
-.brand { margin: 0 0 20px; } .brand img { display: block; height: 40px; width: auto; margin-left: -14px; }
+.brand { margin: 0 0 20px; } .brand img { display: block; height: 40px; width: auto; margin-left: -8px; }
