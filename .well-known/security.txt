@@ -1,0 +1,6 @@
+# Security contact for Home Control, Home Energy, Home Network and the Home Control add-on (RFC 9116).
+Contact: mailto:security@devitalsoftware.com
+Expires: 2027-12-01T00:00:00.000Z
+Policy: https://devitalsoftware.com/security.html
+Canonical: https://devitalsoftware.com/.well-known/security.txt
+Preferred-Languages: en, sv
