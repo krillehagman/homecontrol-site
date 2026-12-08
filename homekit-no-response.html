@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeKit device says “No Response”? How to find out why</title>
+<meta name="description" content="What “No Response” in Apple Home means, and how to tell whether the device, its bridge, the home hub, the Wi‑Fi, a Thread border router or a battery is to blame.">
+<meta name="apple-itunes-app" content="app-id=6819718217">
+<link rel="canonical" href="https://devitalsoftware.com/homekit-no-response">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Devital Software">
+<meta property="og:title" content="HomeKit device says “No Response”? How to find out why">
+<meta property="og:description" content="Before you replace the device: six checks that tell you whether it's the device, its bridge, the hub, the Wi‑Fi, Thread or a battery.">
+<meta property="og:url" content="https://devitalsoftware.com/homekit-no-response"><meta property="og:image" content="https://devitalsoftware.com/shots/share.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css"><link rel="icon" href="brand/devitalsoftware-tile-dark.svg" type="image/svg+xml"><link rel="icon" href="brand/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="brand/apple-touch-icon.png"></head>
+<body><main>
+<header><a class="brand" href="./"><picture><source srcset="brand/devitalsoftware-lockup-dark.svg" media="(prefers-color-scheme: dark)"><img src="brand/devitalsoftware-lockup-light.svg" alt="DevitalSoftware" height="40"></picture></a>
+<nav><a href="./">Home Control</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="security.html">Security</a></nav></header>
+<h1>HomeKit says “No Response”?</h1>
+<p class="lead">It means Apple Home couldn't reach the device just now. The fix depends on why, and most of the time it isn't the device. Before you reset or replace it, run these checks.</p>
+
+<section>
+<h2>1. Did others drop out at the same time?</h2>
+<p>If several devices went “No Response” together, it's almost always the home hub (the Apple TV or HomePod that runs your home), the Wi‑Fi or a power blip, not the devices. Check the hub first: in the Home app, see which hub is in charge, and restart it.</p>
+</section>
+
+<section>
+<h2>2. Is it behind a bridge?</h2>
+<p>Many devices reach Apple Home through a bridge, such as a Hue, IKEA or Aqara hub. If the bridge dropped out, everything behind it did too. Restart the bridge. If the bridge looks connected but its devices don't answer, the home hub has often lost touch with the bridge: try choosing another home hub in the Home app.</p>
+</section>
+
+<section>
+<h2>3. Does it happen at the same hours?</h2>
+<p>Dropouts that start at about the same time every night point to something on a schedule: a router that restarts, a firmware update window, or a timer plug cutting the power.</p>
+</section>
+
+<section>
+<h2>4. Is the battery low?</h2>
+<p>Battery devices can start dropping out as the battery runs low, before it's empty. If the dropouts began as the level fell, change the battery before anything else.</p>
+</section>
+
+<section>
+<h2>5. Many short dropouts, at any time?</h2>
+<p>Lots of brief dropouts spread over the day usually mean a weak signal. Move the device and what it connects to closer together, or add something in between. For Thread devices, check which border router they use: one weak HomePod mini can take several devices down with it.</p>
+</section>
+
+<section>
+<h2>6. Offline for hours?</h2>
+<p>A device that has been gone for hours is usually without power, unpaired or broken, not suffering from a bad connection. Check that it has power, then look at it in the maker's own app.</p>
+</section>
+
+<div class="hero tip"><div>
+<h2>Let the app keep the log</h2>
+<p>These checks need a history: when each device dropped out, for how long, and what else dropped out with it. <a href="./">Home Control</a> keeps that history and works out the likely cause for each device: its bridge, several devices at once (the hub, Wi‑Fi or power), a low battery, the same hours of the day, or a weak signal.</p>
+<ul>
+<li>Several devices dropping out together points to the hub, Wi‑Fi or power</li>
+<li>Thread and Matter diagnostics: border routers, devices that don't answer, why pairing fails</li>
+<li>“Did the fix help?”: mark a new battery or a moved hub, and compare the two weeks before and after</li>
+</ul>
+<p>It records while it's open, and a Mac at home records around the clock. A room turns red on the free floor plan when a device in it stops answering; the full history comes with a 14-day free trial.</p>
+<p><a class="button" href="https://apps.apple.com/app/id6819718217">View on the App Store</a></p>
+<p class="note">Free to download. No account. Made by the person writing this page.</p>
+</div>
+<img class="phone" loading="lazy" src="shots/iphone-2.webp" width="480" height="1043" alt="Home Control on iPhone: every dropout of the garden camera logged with its time and length, and the likely cause.">
+</div>
+
+<footer><p><img src="brand/devitalsoftware-tile-dark.svg" alt="" width="18" height="18"> Devital Software · © 2026 Krister Hagman</p>
+<p><a href="./">Home Control</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy</a> · <a href="security.html">Security</a> · <a href="/.well-known/security.txt">security.txt</a></p></footer>
+</main></body></html>

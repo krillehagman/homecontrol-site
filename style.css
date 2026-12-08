@@ -24,3 +24,4 @@ h2.strip { margin-top: 40px; } .sub { color: var(--muted); margin: 0 0 12px; }
 .platforms { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; } @media (max-width: 600px) { .platforms { grid-template-columns: 1fr; } }
 .platform { display: flex; flex-direction: column; gap: 4px; background: var(--card); border-radius: 14px; padding: 14px; color: var(--text); text-decoration: none; }
 .platform img { width: 100%; height: 160px; object-fit: contain; margin-bottom: 8px; } .platform strong { color: var(--accent); } .platform span { color: var(--muted); font-size: 15px; }
+.tip { background: var(--card); border-radius: 14px; padding: 4px 20px 16px; margin: 32px 0 16px; align-items: start; } .tip .phone { margin-top: 24px; }
