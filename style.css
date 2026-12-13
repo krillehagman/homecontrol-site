@@ -30,3 +30,5 @@ h2.strip { margin-top: 40px; } .sub { color: var(--muted); margin: 0 0 12px; }
 details { border-top: 1px solid color-mix(in srgb, var(--muted) 22%, transparent); padding: 10px 0; scroll-margin-top: 16px; }
 details:first-of-type { border-top: 0; } summary { cursor: pointer; font-weight: 600; } details[open] summary { margin-bottom: 4px; }
 details p { margin: 8px 0; } .shot { display: block; width: 200px; height: auto; border-radius: 14px; margin: 12px 0 4px; } .shot.wide { width: 100%; max-width: 480px; border-radius: 10px; }
+.store { display: flex; align-items: center; gap: 20px; margin: 0 0 16px; } .store img { display: block; height: 50px; width: auto; }
+.store .qr { height: 100px; width: 100px; border-radius: 8px; background: #fff; padding: 6px; } @media (max-width: 600px) { .store .qr { display: none; } }
