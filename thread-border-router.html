@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thread devices dropping out? Check your border router</title>
+<meta name="description" content="Why Thread devices in Apple Home drop out together, how many border routers you need (HomePod mini, HomePod, Apple TV 4K), and five checks to find the weak spot.">
+<meta name="apple-itunes-app" content="app-id=6819718217">
+<link rel="canonical" href="https://devitalsoftware.com/thread-border-router">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Devital Software">
+<meta property="og:title" content="Thread devices dropping out? Check your border router">
+<meta property="og:description" content="Five checks for Thread devices that drop out: border routers, more than one Thread network, battery-only rooms and Wi‑Fi.">
+<meta property="og:url" content="https://devitalsoftware.com/thread-border-router"><meta property="og:image" content="https://devitalsoftware.com/shots/share.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css"><link rel="icon" href="brand/devitalsoftware-tile-dark.svg" type="image/svg+xml"><link rel="icon" href="brand/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="brand/apple-touch-icon.png"></head>
+<body><main>
+<header><a class="brand" href="./"><picture><source srcset="brand/devitalsoftware-lockup-dark.svg" media="(prefers-color-scheme: dark)"><img src="brand/devitalsoftware-lockup-light.svg" alt="DevitalSoftware" height="40"></picture></a>
+<nav><a href="./">Home Control</a><a href="faq">FAQ</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="security.html">Security</a></nav></header>
+<h1>Thread devices dropping out?</h1>
+<p class="lead">Thread devices reach Apple Home through a border router: a HomePod mini, a HomePod (2nd generation), an Apple TV 4K with Ethernet, or a maker's hub. When the border router has trouble, every device behind it does too. These checks find where it breaks.</p>
+<p class="callout"><strong>Short on time?</strong> <a href="./">Home Control</a> lists your Thread border routers and warns when you have just one. <a href="#app">How it helps</a> · <a href="https://apps.apple.com/app/id6819718217">Get it on the App Store</a></p>
+<section>
+<h2>1. Did all your Thread devices drop out at once?</h2>
+<p>Then it’s the border router, not the devices. With only one, every Thread device goes “No Response” whenever it restarts or installs an update. Add a second border router, so the other one takes over.</p>
+</section>
+
+<section>
+<h2>2. Where is the border router?</h2>
+<p>A single HomePod mini in one corner of the house has to reach every Thread device. Put border routers where the devices are, or add mains-powered Thread devices in between: plugs and bulbs pass the signal on.</p>
+</section>
+
+<section>
+<h2>3. Is a room full of battery devices?</h2>
+<p>Battery Thread devices, such as sensors and buttons, only use the mesh; they don’t pass the signal on to others. A room with only battery devices and no border router or Thread plug nearby is where dropouts start.</p>
+</section>
+
+<section>
+<h2>4. Do you have more than one Thread network?</h2>
+<p>Some makers’ hubs start their own Thread network instead of joining Apple’s. Devices then end up split between networks that don’t help each other. Check which network each border router runs, and follow the maker’s steps to join the same one.</p>
+</section>
+
+<section>
+<h2>5. How does the border router reach your network?</h2>
+<p>The border router talks to the rest of your home over Wi‑Fi or Ethernet. If its own Wi‑Fi link is weak, every Thread device behind it suffers. An Apple TV 4K on Ethernet is the steadiest choice.</p>
+</section>
+
+<p>Matter devices stopped answering after a router change? Matter uses IPv6 on your home network, so the router must not block it there. For devices that say “No Response” in general, see <a href="homekit-no-response">six checks to find out why</a>.</p>
+<div class="hero tip" id="app"><div>
+<h2>Let the app check the mesh</h2>
+<p><a href="./">Home Control</a> has a Thread &amp; Matter page (Settings › Thread &amp; Matter, no unlock needed). It lists your Thread border routers and networks, the Matter devices in your home, and devices waiting to pair, and shows what came and went.</p>
+<ul>
+<li>Recommends a second border router when you have only one</li>
+<li>Warns about more than one Thread network, border routers that don’t answer, and rooms with only battery Thread devices</li>
+<li>Checks whether a Matter device can be added, and spots leftover pairing announcements</li>
+</ul>
+<p>Reliability shows which devices dropped out together, so you can tell a border router restart from a single bad device.</p>
+<div class="store"><a href="https://apps.apple.com/app/id6819718217"><picture><source srcset="badges/app-store-white.svg" media="(prefers-color-scheme: dark)"><img src="badges/app-store-black.svg" alt="Download on the App Store" width="150" height="50"></picture></a></div>
+<p class="note">Free to download. No account. Made by the person writing this page.</p>
+</div>
+<img class="phone" loading="lazy" src="shots/iphone-2.webp" width="480" height="1043" alt="Home Control on iPhone: every dropout of a device logged with its time and length, and the likely cause.">
+</div>
+
+<footer><p><img src="brand/devitalsoftware-tile-dark.svg" alt="" width="18" height="18"> Devital Software · © 2026 Krister Hagman</p>
+<p><a href="./">Home Control</a> · <a href="faq">FAQ</a> · <a href="whats-new">What’s new</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy</a> · <a href="security.html">Security</a> · <a href="press">Press</a> · <a href="/.well-known/security.txt">security.txt</a></p></footer>
+</main></body></html>
