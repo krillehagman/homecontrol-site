@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matter devices stopped responding after a new router? Here’s why</title>
+<meta name="description" content="Why Matter devices in Apple Home stop answering after you replace or reset your router, and five checks: Wi‑Fi name, IPv6 on the home network, isolation, the home hub and resets.">
+<meta name="apple-itunes-app" content="app-id=6819718217">
+<link rel="canonical" href="https://devitalsoftware.com/matter-after-router-change">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Devital Software">
+<meta property="og:title" content="Matter devices stopped responding after a new router? Here’s why">
+<meta property="og:description" content="New router, and Matter devices say “No Response”? Five checks, from the Wi‑Fi name to IPv6 on your home network.">
+<meta property="og:url" content="https://devitalsoftware.com/matter-after-router-change"><meta property="og:image" content="https://devitalsoftware.com/shots/share.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css"><link rel="icon" href="brand/devitalsoftware-tile-dark.svg" type="image/svg+xml"><link rel="icon" href="brand/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="brand/apple-touch-icon.png"></head>
+<body><main>
+<header><a class="brand" href="./"><picture><source srcset="brand/devitalsoftware-lockup-dark.svg" media="(prefers-color-scheme: dark)"><img src="brand/devitalsoftware-lockup-light.svg" alt="DevitalSoftware" height="40"></picture></a>
+<nav><a href="./">Home Control</a><a href="faq">FAQ</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="security.html">Security</a></nav></header>
+<h1>Matter devices gone after a router change?</h1>
+<p class="lead">A new router, a reset or a new mesh system often leaves Matter devices saying “No Response”, even though everything else works. Usually nothing is broken: the devices just can’t find their way to your home hub on the new network. Work through these checks before you reset anything.</p>
+<p class="callout"><strong>Short on time?</strong> <a href="./">Home Control</a> shows whether the devices are on the network at all, or whether only HomeKit can’t reach them. <a href="#app">How it helps</a> · <a href="https://apps.apple.com/app/id6819718217">Get it on the App Store</a></p>
+<section>
+<h2>1. Did the Wi‑Fi name or password change?</h2>
+<p>Matter devices that use Wi‑Fi only know the old network. If the new router has a different name or password, they can’t join it. Giving the new network the same name and password often brings them back; otherwise they have to be added again.</p>
+</section>
+
+<section>
+<h2>2. Is IPv6 on in your home network?</h2>
+<p>Matter talks over IPv6 inside your home. The router must not turn IPv6 off or block it on the local network. Your internet provider doesn’t need to offer IPv6 for this; it’s about the network inside your home.</p>
+</section>
+
+<section>
+<h2>3. Are devices kept apart?</h2>
+<p>Guest networks, “client isolation” and settings that filter multicast stop devices from finding each other. Put your HomePods, Apple TV and Matter devices on the same main network, without isolation.</p>
+</section>
+
+<section>
+<h2>4. Are your home hub and HomePods on the new network?</h2>
+<p>The Apple TV or HomePod that runs your home has to be on the same network as the devices. The Home app warns when a HomePod is on a different Wi‑Fi network than your iPhone. Restart the home hub once everything is on the new network; it also restarts Thread if it’s a border router.</p>
+</section>
+
+<section>
+<h2>5. Did you remove a device to try again?</h2>
+<p>A Matter device removed from the Home app without a factory reset can’t simply be added again. Reset it as the maker describes, then add it.</p>
+</section>
+
+<p>Thread devices dropping out together? <a href="thread-border-router">Check your border router</a>. For devices that say “No Response” in general, see <a href="homekit-no-response">six checks to find out why</a>.</p>
+<div class="hero tip" id="app"><div>
+<h2>Let the app tell you which it is</h2>
+<p><a href="./">Home Control</a>’s Thread &amp; Matter page (Settings › Thread &amp; Matter, no unlock needed) lists the Matter devices in your home and your Thread border routers, and shows what came and went.</p>
+<ul>
+<li>Devices on the network but not reachable from HomeKit point to the home hub; devices missing from the network point to power, batteries or coverage</li>
+<li>Checks whether a Matter device can be added, and spots leftover pairing announcements that make the Home app say “Accessory Not Found”</li>
+<li>Reliability shows which devices dropped out together, and when</li>
+</ul>
+<div class="store"><a href="https://apps.apple.com/app/id6819718217"><picture><source srcset="badges/app-store-white.svg" media="(prefers-color-scheme: dark)"><img src="badges/app-store-black.svg" alt="Download on the App Store" width="150" height="50"></picture></a></div>
+<p class="note">Free to download. No account. Made by the person writing this page.</p>
+</div>
+<img class="phone" loading="lazy" src="shots/iphone-2.webp" width="480" height="1043" alt="Home Control on iPhone: every dropout of a device logged with its time and length, and the likely cause.">
+</div>
+
+<footer><p><img src="brand/devitalsoftware-tile-dark.svg" alt="" width="18" height="18"> Devital Software · © 2026 Krister Hagman</p>
+<p><a href="./">Home Control</a> · <a href="faq">FAQ</a> · <a href="whats-new">What’s new</a> · <a href="support.html">Support</a> · <a href="privacy.html">Privacy</a> · <a href="security.html">Security</a> · <a href="press">Press</a> · <a href="/.well-known/security.txt">security.txt</a></p></footer>
+</main></body></html>
